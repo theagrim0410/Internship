@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Process the supplied input; remove exact duplicates; quarantine invalid dates/missing prices; reconcile accepted rows.,PASS: loaded 525 rows; removed 25 exact duplicates; quarantined 17; accepted 483.,PASS,Input=525; exact duplicates removed=25; after dedup=500; quarantined=17; accepted=483.
+T02,Missing or empty input,Reject an empty dataset with a clear validation error.,PASS: correctly rejected empty input (Input is empty or missing.),PASS,Validation function was run with an empty DataFrame containing the expected columns.
+T03,Constraint violation,Reject a record with unit_price below zero.,PASS: correctly rejected negative unit_price (Constraint violation: unit_price cannot be negative.),PASS,Validation function was run on a one-row copy with unit_price deliberately set to -1; source CSV was not modified.
