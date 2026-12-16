@@ -64,7 +64,7 @@ Reconciliation: 525 input rows = 25 exact duplicate rows removed + 17 quarantine
 Run from the folder containing the original `retail-sales-raw.csv`:
 
 ```bash
-python clean_transactions.py
+python solve.py
 ```
 
 Required Python packages: `pandas` and `numpy`.
