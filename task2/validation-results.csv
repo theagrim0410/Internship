@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input: 2 units, price 10, cost 6, not returned",Net sales=20.00; gross profit=8.00,Net sales=20.00; gross profit=8.00,PASS,Executed controlled fixture; arithmetic matches expected values.
+T02,Empty input,Return EMPTY_INPUT with zero rows and zero totals,"{'rows': 0, 'net_sales': 0.0, 'gross_profit': 0.0, 'status': 'EMPTY_INPUT'}",PASS,Executed empty DataFrame; function returned EMPTY_INPUT.
+T03,Constraint violation: quantity is zero,Raise ValueError: quantity must be a positive number,ValueError: Constraint violation: quantity must be a positive number,PASS,Executed zero-quantity fixture and confirmed validation exception.
