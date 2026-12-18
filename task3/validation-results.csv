@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal case; All regions and months,Net sales=699180.00; gross profit=244662.88,Net sales=699180.00; gross profit=244662.88,PASS,Full valid dataset totals recalculated and compared with Task 02 baseline.
+T02,No-data filter combination,Zero rows; net sales=0; gross profit=0,Rows=0; net sales=0.00; gross profit=0.00,PASS,Unmatched region/month subset returned zero rows; KPI formula uses IFERROR to show zero.
+T03,"Manual subset: Region North, Month 2026-01",Net sales=20150.00; gross profit=7512.47,Net sales=20150.00; gross profit=7512.47,PASS,Calculated directly from cleaned rows filtered to North and January 2026.
