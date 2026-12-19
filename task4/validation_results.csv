@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Process valid input; deduplicate exact repeats and include only non-returned rows with known price. Expected eligible rows: 452.,Processed 525 source rows; 500 rows after exact deduplication; 452 eligible analysis rows.,PASS,evidence/validation-log.txt; working_analysis.xlsx; cleaned_analysis.csv
+T02,Missing or empty input,Reject empty input with a clear error; do not produce analysis output.,Input contains no rows.,PASS,evidence/validation-log.txt; task4_analysis.py
+T03,Constraint violation,Reject a record with quantity <= 0 before calculations.,Quantity must be greater than zero.,PASS,evidence/validation-log.txt; task4_analysis.py

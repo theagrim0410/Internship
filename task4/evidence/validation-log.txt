@@ -1,0 +1,7 @@
+TASK 04 VALIDATION EVIDENCE
+==========================
+T01 Normal input: PASS. 525 input rows; 500 after exact-row deduplication; 452 included in profitability analysis.
+T02 Empty input: PASS. Observed exception: Input contains no rows.
+T03 Constraint violation: PASS. Observed exception: Quantity must be greater than zero.
+
+All three tests were executed against the included transformation function. These are software/data-pipeline checks, not independent business validation.

@@ -1,0 +1,9 @@
+TASK 04 SUBMISSION CHECKLIST
+[✓] Decision memo and presentation included.
+[✓] Working files open successfully; input and output files identifiable.
+[✓] README documents tools, steps, assumptions and limitations.
+[✓] Three margin improvements ranked and impact estimated.
+[✓] At least three validation cases include expected, observed and evidence.
+[✓] Inputs, assumptions, setup and limitations documented for reproducibility.
+[✓] No passwords, API keys or real customer records added.
+NOTE: Verify ZIP extraction and open the PDF/PPTX/XLSX files before upload.
